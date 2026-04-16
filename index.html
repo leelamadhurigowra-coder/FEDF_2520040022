@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>MindBridge</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>MindBridge</h1>
+
+<select id="role">
+<option>Select Mode</option>
+<option>Learning</option>
+<option>Teaching</option>
+</select>
+
+<nav>
+<button onclick="showPage('dashboard')">Dashboard</button>
+<button onclick="showPage('courses')">Courses</button>
+<button onclick="showPage('progress')">Progress</button>
+<button onclick="showPage('about')">About</button>
+</nav>
+
+</header>
+
+
+<!-- DASHBOARD -->
+
+<section id="dashboard" class="page">
+
+<div class="hero">
+
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+
+<div class="hero-text">
+
+<h2>Welcome to MindBridge</h2>
+
+<p>
+MindBridge is an interactive digital platform designed to connect students and teachers in a collaborative learning environment. 
+It supports learning from the most basic concepts up to 12th standard subjects through structured courses and engaging content.
+</p>
+
+<p>
+Students can explore subjects, read topic explanations, attempt quizzes, attend online meetings, and track their academic progress. 
+Teachers can share knowledge, guide learners and build an interactive learning community.
+</p>
+
+<div class="features">
+
+<button onclick="showPage('quiz')">Take Quiz</button>
+<button onclick="showPage('meeting')">Join Meeting</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- COURSES -->
+
+<section id="courses" class="page">
+
+<h2>Subjects and Topics</h2>
+
+<p class="description">
+MindBridge offers a wide range of subjects designed for students from elementary level to class 12. 
+Each subject is divided into easy-to-understand topics that provide clear explanations and practical understanding.
+</p>
+
+<div class="cards">
+
+<div class="card" onclick="showTopics('math')">
+<img src="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d">
+<h3>Mathematics</h3>
+</div>
+
+<div class="card" onclick="showTopics('science')">
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d">
+<h3>Science</h3>
+</div>
+
+<div class="card" onclick="showTopics('english')">
+<img src="https://images.unsplash.com/photo-1455390582262-044cdead277a">
+<h3>English</h3>
+</div>
+
+</div>
+
+<div id="topics"></div>
+
+<div id="content"></div>
+
+</section>
+
+
+
+<!-- QUIZ -->
+
+<section id="quiz" class="page">
+
+<h2>Quick Quiz</h2>
+
+<p>
+Quizzes help students test their understanding of topics and improve problem-solving skills. 
+They provide immediate feedback and help learners identify areas that need improvement.
+</p>
+
+<h3>Question:</h3>
+
+<p>What is 5 + 3 ?</p>
+
+<button onclick="checkAnswer(8)">8</button>
+<button onclick="checkAnswer(6)">6</button>
+<button onclick="checkAnswer(10)">10</button>
+
+<p id="quizResult"></p>
+
+</section>
+
+
+
+<!-- MEETING -->
+
+<section id="meeting" class="page">
+
+<h2>Online Class Meetings</h2>
+
+<p>
+MindBridge allows teachers and students to connect through online meetings. 
+These sessions provide an opportunity for live discussions, doubt solving and collaborative learning.
+</p>
+
+<p>
+Teachers can conduct lectures while students can actively participate, ask questions and gain deeper understanding of subjects.
+</p>
+
+<button onclick="alert('Meeting Joined Successfully')">Join Meeting</button>
+
+</section>
+
+
+
+<!-- PROGRESS -->
+
+<section id="progress" class="page">
+
+<h2>Student Progress</h2>
+
+<p>
+Tracking academic progress helps students understand their performance and identify areas for improvement.
+MindBridge provides simple progress indicators for attendance, marks and course completion.
+</p>
+
+<p><b>Attendance:</b> 90%</p>
+
+<p><b>Marks:</b> 85%</p>
+
+<p><b>Course Completion:</b> 70%</p>
+
+</section>
+
+
+
+<!-- ABOUT -->
+
+<section id="about" class="page">
+
+<h2>About MindBridge</h2>
+
+<img class="aboutimg" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+
+<p>
+MindBridge is a modern learning platform designed to bridge the gap between teaching and learning.
+It focuses on providing quality educational resources that are easy to understand and engaging for students.
+</p>
+
+<p>
+The platform supports multiple subjects, structured lessons, quizzes, and interactive discussions. 
+Its goal is to encourage curiosity, creativity and lifelong learning among students.
+</p>
+
+<p>
+By combining technology with education, MindBridge creates a digital classroom where learning becomes flexible,
+accessible and enjoyable for everyone.
+</p>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

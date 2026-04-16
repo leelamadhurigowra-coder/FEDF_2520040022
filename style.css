@@ -1,0 +1,114 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f6f4ff;
+color:#333;
+}
+
+header{
+background:#e7e2ff;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav button{
+padding:10px 15px;
+margin:5px;
+border:none;
+background:#c9c2ff;
+border-radius:8px;
+cursor:pointer;
+}
+
+nav button:hover{
+background:#b3abff;
+}
+
+.page{
+display:none;
+padding:40px;
+min-height:100vh;
+}
+
+#dashboard{
+display:block;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.hero img{
+width:500px;
+border-radius:15px;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.features button{
+padding:12px 20px;
+margin:10px;
+background:#d7d1ff;
+border:none;
+border-radius:10px;
+}
+
+/* COURSES */
+
+.description{
+max-width:700px;
+margin:auto;
+text-align:center;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:15px;
+width:220px;
+cursor:pointer;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+#topics button{
+padding:10px;
+margin:10px;
+background:#ddd8ff;
+border:none;
+border-radius:8px;
+}
+
+#content{
+max-width:700px;
+margin:auto;
+margin-top:20px;
+}
+
+.aboutimg{
+width:400px;
+display:block;
+margin:auto;
+border-radius:15px;
+margin-bottom:20px;
+}
